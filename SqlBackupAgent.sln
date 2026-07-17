@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02B73805-DE7F-47BC-A023-3A0AFFD813A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SqlBackupAgent.Core", "src\SqlBackupAgent.Core\SqlBackupAgent.Core.csproj", "{5D1650D7-206F-4FEE-AE6A-DE537B1A2F37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SqlBackupAgent.App", "src\SqlBackupAgent.App\SqlBackupAgent.App.csproj", "{42E583A0-C00B-43D3-9884-EDAF3B569559}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5D1650D7-206F-4FEE-AE6A-DE537B1A2F37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D1650D7-206F-4FEE-AE6A-DE537B1A2F37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D1650D7-206F-4FEE-AE6A-DE537B1A2F37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D1650D7-206F-4FEE-AE6A-DE537B1A2F37}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42E583A0-C00B-43D3-9884-EDAF3B569559}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42E583A0-C00B-43D3-9884-EDAF3B569559}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42E583A0-C00B-43D3-9884-EDAF3B569559}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42E583A0-C00B-43D3-9884-EDAF3B569559}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5D1650D7-206F-4FEE-AE6A-DE537B1A2F37} = {02B73805-DE7F-47BC-A023-3A0AFFD813A3}
+		{42E583A0-C00B-43D3-9884-EDAF3B569559} = {02B73805-DE7F-47BC-A023-3A0AFFD813A3}
+	EndGlobalSection
+EndGlobal

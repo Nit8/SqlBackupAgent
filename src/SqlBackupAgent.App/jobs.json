@@ -1,0 +1,86 @@
+{
+  "_comment1": "========================================================================",
+  "_comment2": "SqlBackupAgent - job definitions",
+  "_comment3": "Edit this file to add/remove backup jobs. Reload is automatic on service restart.",
+  "_comment4": "Use 'SqlBackupAgent.exe validate-config' after editing to check syntax.",
+  "workingDirectory": null,
+  "jobs": [
+    {
+      "name": "mssql-daily-full",
+      "enabled": true,
+      "description": "Nightly full backup of all user databases on the local SQL Server",
+      "source": {
+        "type": "mssql",
+        "connectionString": "Server=localhost;Database=master;Integrated Security=True;TrustServerCertificate=True;",
+        "backupType": "full",
+        "databases": []
+      },
+      "destination": {
+        "type": "local",
+        "path": "C:\\Backups\\MSSQL",
+        "fileNamePattern": "{job}_{db}_{date}_{time}.{ext}"
+      },
+      "schedule": {
+        "cron": "0 0 2 * * ?",
+        "timeZone": null
+      },
+      "retention": {
+        "keepLast": 7,
+        "keepDays": null
+      },
+      "notifications": {
+        "notifyOnSuccess": false,
+        "notifyOnFailure": true
+      }
+    },
+    {
+      "name": "mssql-hourly-log",
+      "enabled": false,
+      "description": "Hourly transaction-log backup (requires DB in FULL recovery model)",
+      "source": {
+        "type": "mssql",
+        "connectionString": "Server=localhost;Database=master;Integrated Security=True;TrustServerCertificate=True;",
+        "backupType": "log",
+        "databases": [ "MyAppDb" ]
+      },
+      "destination": {
+        "type": "local",
+        "path": "C:\\Backups\\MSSQL\\Logs",
+        "fileNamePattern": "{job}_{db}_{date}_{time}.{ext}"
+      },
+      "schedule": {
+        "cron": "0 0 * * * ?",
+        "timeZone": null
+      },
+      "retention": {
+        "keepLast": 48
+      },
+      "notifications": null
+    },
+    {
+      "name": "firebase-firestore-export",
+      "enabled": false,
+      "description": "Weekly JSON export of all Firestore collections",
+      "source": {
+        "type": "firebase",
+        "credentialsPath": "C:\\ProgramData\\SqlBackupAgent\\firebase-sa.json",
+        "projectId": "my-firebase-project",
+        "firebaseService": "firestore",
+        "collections": []
+      },
+      "destination": {
+        "type": "local",
+        "path": "C:\\Backups\\Firebase",
+        "fileNamePattern": "{job}_{db}_{date}_{time}.{ext}"
+      },
+      "schedule": {
+        "cron": "0 0 3 ? * MON",
+        "timeZone": null
+      },
+      "retention": {
+        "keepLast": 12
+      },
+      "notifications": null
+    }
+  ]
+}

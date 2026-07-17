@@ -1,0 +1,93 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+
+# .NET Core / .NET 5+ project lock files
+*.lock.json
+project.lock.json
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Rider / IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# .NET prerequisites
+*.dll.config
+*.pdb
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# Publish output
+publish/
+[Pp]ublish/
+*.publishproj
+*.publishsettings
+PublishProfiles/
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+TestResults/
+
+# Local user-specific files
+*.local.json
+appsettings.Local.json
+jobs.local.json
+
+# Firebase credentials — NEVER commit these
+firebase-sa.json
+*-firebase-sa.json
+*-sa.json
+service-account*.json
+
+# SQL backup files — NEVER commit these
+*.bak
+*.dif
+*.trn
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# JetBrains
+*.dotCover
+*.dotSettings
+
+# Cloudflare Tunnel token files
+cloudflared-*.json
+cf-tunnel-*.json
